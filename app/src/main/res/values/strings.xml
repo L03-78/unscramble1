@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Palabra Desordenada</string>
+    <string name="instructions">Ordena la palabra utilizando todas las letras.</string>
+    <string name="skip">Saltar</string>
+    <string name="submit">Enviar</string>
+    <string name="score">Puntuación: %d</string>
+    <string name="word_count">%d/10</string>
+    <string name="enter_your_word">Escribe tu palabra</string>
+    <string name="congratulations">¡Felicidades!</string>
+    <string name="you_scored">Obtuviste: %d puntos</string>
+    <string name="exit">Salir</string>
+    <string name="play_again">Jugar de nuevo</string>
+    <string name="wrong_guess">¡Palabra incorrecta!</string>
+</resources>
+
